@@ -1,0 +1,19 @@
+[0m[38;2;0;255;0;1m[ 31%]:[0m [38;2;255;0;255;1m<War_echos>[0m cache compiling.debug src/controle.cpp[0m
+[0m[1;38;2;255;0;0;1merror: [0msrc/controle.cpp:14:23: error: no matching function for call to ‘Inputs::moviment(int&, int&)’
+   14 |       Inputs::moviment(x,y);
+      |       ~~~~~~~~~~~~~~~~^~~~~
+  • there is 1 candidate
+In file included from src/controle.cpp:1:
+    • candidate 1: ‘void Inputs::moviment(sf::CircleShape, int, int)’
+      src/hearde/control.h:7:9:
+          7 |    void moviment(sf::CircleShape shape,int x ,int y);
+            |         ^~~~~~~~
+      • candidate expects 3 arguments, 2 provided
+src/controle.cpp: In member function ‘void Inputs::mover_player(sf::CircleShape, int, int)’:
+src/controle.cpp:22:17: error: no matching function for call to ‘sf::CircleShape::move(int&, int&)’
+   22 |      shaper.move(x,y);
+      |      ~~~~~~~~~~~^~~~~
+  • there is 1 candidate
+In file included from /home/tar/.xmake/packages/s/sfml/3.0.1/2a93fc39b3374fcfb58a49ccc01a35e1/include/SFML/Graphics/Shape.hpp:37,
+                 from /home/tar/.xmake/packages/s/sfml/3.0.1/2a93fc39b3374fcfb58a49ccc01a35e1/include/SFML/Graphics/CircleShape.hpp:32,
+  [38;2;255;255;0m> in [1msrc/controle.cpp[0m
